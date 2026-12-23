@@ -1,0 +1,4 @@
+Cluster,Jumlah_Produk,Unit_Sold_Mean,Unit_Sold_Median,Transaction_Mean,Transaction_Median,Total_Income_Mean,Total_Income_Median,Persentase_Produk,Kategori_Kinerja
+0,61,508.34,517.0,91.84,93.0,13330.63,13405.0,30.5,Kinerja Penjualan Tinggi
+1,80,309.71,304.5,55.89,54.0,6698.55,7008.0,40.0,Kinerja Penjualan Menengah
+2,59,120.39,124.0,21.85,22.0,2100.78,1739.5,29.5,Kinerja Penjualan Rendah
