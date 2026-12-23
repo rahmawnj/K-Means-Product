@@ -3,4 +3,3 @@ numpy
 scikit-learn
 matplotlib
 jupyter
-itables>=2.4.0
